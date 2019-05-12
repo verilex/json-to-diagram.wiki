@@ -1,4 +1,6 @@
-jsonToDiagram(target, json)
+# json-to-diagram
+## Example Usage 
+`jsonToDiagram(target, json)`
 target: container element to insert diagram into
 json: json to parse
 
